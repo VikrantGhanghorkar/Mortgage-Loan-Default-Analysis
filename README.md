@@ -107,6 +107,12 @@ Loan-Default-Analysis/
 ├── Documentation/
 │   ├── Project_Report.pdf
 │   └── Stakeholder_Findings_Recommendations.pdf
+├── Data/
+│   ├── README.md
+│   ├── Missing_Value_Profile.csv
+│   ├── Numeric_Profile.csv
+│   └── Excel/
+│       └── README.md  # explains the local Excel workpaper; workbook is not in the public package pending licence confirmation
 └── assets/
     ├── page1_dashboard.png
     └── page2_dashboard.png
