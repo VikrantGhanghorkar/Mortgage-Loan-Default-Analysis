@@ -56,8 +56,6 @@ Four portfolio KPI cards, a Default/Non-default composition donut, loan volume b
 
 ![Borrower and Loan Risk Analysis](assets/page2_dashboard.png)
 
-The updated Page 2 capture shows an observed default rate of **42.74%** for the DTI-above-50 group (3,692 of 8,639 loans) and **20.27%** for borrowers earning above $9,000. The footer now agrees with the chart at 20.27%. A DTI value of exactly 50 is retained in the `40-50` group, consistent with the SQL `CASE` and DAX `DTI Group` definitions. Formula-editor captures for both corrected calculated columns are included in `PowerBI/Screenshots/`. See `PowerBI/Validation_Note.md` for the reconciliation and PBIX release check.
-
 Observed default-rate comparisons across credit-score, monthly-income, DTI, LTV and age groups, plus a loan-purpose matrix. Missing categories are distinguished visually.
 
 ## Data quality
