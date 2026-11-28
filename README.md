@@ -102,7 +102,7 @@ Loan-Default-Analysis/
 ├── PowerBI/
 │   ├── README.md
 │   ├── DAX_Reference.md
-│   ├── Validation_Note.md
+│   ├── Loan_Default_Analysis.pbix
 │   └── Screenshots/
 ├── Documentation/
 │   ├── Project_Report.docx
