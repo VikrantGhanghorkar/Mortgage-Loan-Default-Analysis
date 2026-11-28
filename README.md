@@ -105,9 +105,7 @@ Loan-Default-Analysis/
 │   ├── Loan_Default_Analysis.pbix
 │   └── Screenshots/
 ├── Documentation/
-│   ├── Project_Report.docx
 │   ├── Project_Report.pdf
-│   ├── Stakeholder_Findings_Recommendations.docx
 │   └── Stakeholder_Findings_Recommendations.pdf
 └── assets/
     ├── page1_dashboard.png
